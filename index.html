@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Krittin Cafe - ร้านกาแฟคริตติน เมนูกาแฟและเครื่องดื่มคุณภาพ พร้อมบรรยากาศอบอุ่น">
+  <title>Krittin Cafe | ร้านกาแฟคริตติน</title>
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="80">
+
+  <!-- Navbar -->
+  <nav id="navbar" class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">
+        <i class="bi bi-cup-hot-fill me-2"></i>Krittin Cafe
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">หน้าแรก</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">เกี่ยวกับเรา</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">เมนู</a></li>
+          <li class="nav-item"><a class="nav-link" href="#location">ที่ตั้ง</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">ติดต่อ</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section d-flex align-items-center">
+    <div class="hero-overlay"></div>
+    <div class="container text-center text-white position-relative">
+      <h1 class="display-3 fw-bold mb-3 hero-title">Krittin Cafe</h1>
+      <p class="lead mb-4 hero-subtitle">ร้านกาแฟคริตติน · ความหอมของกาแฟทุกแก้ว</p>
+      <a href="#menu" class="btn btn-primary btn-lg px-4 me-2">ดูเมนู</a>
+      <a href="#location" class="btn btn-outline-light btn-lg px-4">หาทางมา</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <div class="about-image rounded-4 shadow overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80" alt="บรรยากาศร้านกาแฟ" class="img-fluid w-100">
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <h2 class="section-title mb-3">เกี่ยวกับเรา</h2>
+          <p class="text-muted mb-3">
+            <strong>Krittin Cafe</strong> คือร้านกาแฟเล็กๆ ที่เต็มไปด้วยความรักและความใส่ใจในทุกขั้นตอน 
+            เราคัดสรรเมล็ดกาแฟคุณภาพจากแหล่งปลูกชั้นดี ทั้งในประเทศและต่างประเทศ 
+            เพื่อมอบประสบการณ์การดื่มกาแฟที่พิเศษในทุกแก้ว
+          </p>
+          <p class="text-muted mb-4">
+            ไม่ว่าจะเป็นกาแฟสดใหม่ทุกเช้า เครื่องดื่มพิเศษ หรือขนมอบโฮมเมด 
+            ที่นี่พร้อมต้อนรับคุณด้วยบรรยากาศอบอุ่นและบริการที่เป็นมิตร
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <div class="feature-badge">
+              <i class="bi bi-award-fill text-primary"></i>
+              <span>เมล็ดกาแฟคุณภาพ</span>
+            </div>
+            <div class="feature-badge">
+              <i class="bi bi-heart-fill text-danger"></i>
+              <span>ทำด้วยใจ</span>
+            </div>
+            <div class="feature-badge">
+              <i class="bi bi-shop text-success"></i>
+              <span>บรรยากาศอบอุ่น</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title">เมนูของเรา</h2>
+        <p class="text-muted">เลือกเครื่องดื่มและขนมโปรดของคุณ</p>
+      </div>
+
+      <!-- Menu Tabs -->
+      <ul class="nav nav-pills justify-content-center mb-4 flex-wrap" id="menuTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="coffee-tab" data-bs-toggle="pill" data-bs-target="#coffee" type="button" role="tab">กาแฟ</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="noncoffee-tab" data-bs-toggle="pill" data-bs-target="#noncoffee" type="button" role="tab">เครื่องดื่มอื่นๆ</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="bakery-tab" data-bs-toggle="pill" data-bs-target="#bakery" type="button" role="tab">ขนมและของหวาน</button>
+        </li>
+      </ul>
+
+      <div class="tab-content" id="menuTabContent">
+        <!-- Coffee -->
+        <div class="tab-pane fade show active" id="coffee" role="tabpanel">
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+              <div class="menu-card card h-100 border-0 shadow-sm">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h5 class="card-title mb-0">Espresso</h5>
+                    <span class="price">45฿</span>
+                  </div>
+                  <p class="card-text text-muted small">กาแฟเข้มข้นสกัดสดใหม่</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="menu-card card h-100 border-0 shadow-sm">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h5 class="card-title mb-0">Americano</h5>
+                    <span class="price">55฿</span>
+                  </div>
+                  <p class="card-text text-muted small">เอสเปรสโซ่ผสมน้ำร้อน</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="menu-card card h-100 border-0 shadow-sm">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h5 class="card-title mb-0">Latte</h5>
+                    <span class="price">65฿</span>
+                  </div>
+                  <p class="card-text text-muted small">กาแฟนมหอมนุ่ม</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="menu-card card h-100 border-0 shadow-sm">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h5 class="card-title mb-0">Cappuccino</h5>
+                    <span class="price">65฿</span>
+                  </div>
+                  <p class="card-text text-muted small">กาแฟนมฟองนุ่ม รสกลมกล่อม</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="menu-card card h-100 border-0 shadow-sm">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h5 class="card-title mb-0">Mocha</h5>
+                    <span class="price">75฿</span>
+                  </div>
+                  <p class="card-text text-muted small">กาแฟช็อกโกแลตนุ่มละมุน</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="menu-card card h-100 border-0 shadow-sm">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h5 class="card-title mb-0">Cold Brew</h5>
+                    <span class="price">70฿</span>
+                  </div>
+                  <p class="card-text text-muted small">กาแฟสกัดเย็น รสชาติสะอาด</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Non-Coffee -->
+        <div class="tab-pane fade" id="noncoffee" role="tabpanel">
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+              <div class="menu-card card h-100 border-0 shadow-sm">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h5 class="card-title mb-0">Matcha Latte</h5>
+                    <span class="price">75฿</span>
+                  </div>
+                  <p class="card-text text-muted small">มัทฉะพรีเมียมผสมนม</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="menu-card card h-100 border-0 shadow-sm">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h5 class="card-title mb-0">Chocolate</h5>
+                    <span class="price">65฿</span>
+                  </div>
+                  <p class="card-text text-muted small">ช็อกโกแลตร้อน/เย็น</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="menu-card card h-100 border-0 shadow-sm">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h5 class="card-title mb-0">Thai Tea</h5>
+                    <span class="price">55฿</span>
+                  </div>
+                  <p class="card-text text-muted small">ชาไทยสูตรพิเศษ</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="menu-card card h-100 border-0 shadow-sm">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h5 class="card-title mb-0">Fresh Lemonade</h5>
+                    <span class="price">50฿</span>
+                  </div>
+                  <p class="card-text text-muted small">น้ำมะนาวสดชื่น</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="menu-card card h-100 border-0 shadow-sm">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h5 class="card-title mb-0">Smoothie</h5>
+                    <span class="price">80฿</span>
+                  </div>
+                  <p class="card-text text-muted small">สมูทตี้ผลไม้ตามฤดูกาล</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="menu-card card h-100 border-0 shadow-sm">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h5 class="card-title mb-0">Iced Cocoa</h5>
+                    <span class="price">60฿</span>
+                  </div>
+                  <p class="card-text text-muted small">โกโก้เย็นเข้มข้น</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bakery -->
+        <div class="tab-pane fade" id="bakery" role="tabpanel">
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+              <div class="menu-card card h-100 border-0 shadow-sm">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h5 class="card-title mb-0">Croissant</h5>
+                    <span class="price">55฿</span>
+                  </div>
+                  <p class="card-text text-muted small">ครัวซองต์เนยสดกรอบนอกนุ่มใน</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="menu-card card h-100 border-0 shadow-sm">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h5 class="card-title mb-0">Chocolate Brownie</h5>
+                    <span class="price">65฿</span>
+                  </div>
+                  <p class="card-text text-muted small">บราวนี่ช็อกโกแลตนุ่มฉ่ำ</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="menu-card card h-100 border-0 shadow-sm">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h5 class="card-title mb-0">Cheesecake</h5>
+                    <span class="price">85฿</span>
+                  </div>
+                  <p class="card-text text-muted small">ชีสเค้กครีมชีสนุ่มละมุน</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="menu-card card h-100 border-0 shadow-sm">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h5 class="card-title mb-0">Banana Bread</h5>
+                    <span class="price">50฿</span>
+                  </div>
+                  <p class="card-text text-muted small">ขนมปังกล้วยหอมโฮมเมด</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="menu-card card h-100 border-0 shadow-sm">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h5 class="card-title mb-0">Cookie</h5>
+                    <span class="price">35฿</span>
+                  </div>
+                  <p class="card-text text-muted small">คุกกี้เนยสดอบใหม่</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="menu-card card h-100 border-0 shadow-sm">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h5 class="card-title mb-0">Tiramisu</h5>
+                    <span class="price">95฿</span>
+                  </div>
+                  <p class="card-text text-muted small">ทีรามิสุสูตรอิตาเลียน</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location Section -->
+  <section id="location" class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title">ที่ตั้งร้าน</h2>
+        <p class="text-muted">มาพบเราได้ที่นี่</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <div class="location-info p-4 rounded-4 h-100">
+            <h4 class="mb-4"><i class="bi bi-geo-alt-fill text-primary me-2"></i>ที่อยู่</h4>
+            <p class="mb-3">
+              <strong>Krittin Cafe</strong><br>
+              123 ถนนสุขุมวิท ซอย 21<br>
+              แขวงคลองเตยเหนือ เขตวัฒนา<br>
+              กรุงเทพมหานคร 10110
+            </p>
+            <hr>
+            <p class="mb-2"><i class="bi bi-clock-fill text-primary me-2"></i><strong>เวลาเปิดทำการ</strong></p>
+            <p class="mb-3 text-muted">จันทร์ – อาทิตย์ 08:00 – 20:00 น.</p>
+            <p class="mb-2"><i class="bi bi-telephone-fill text-primary me-2"></i><strong>โทรศัพท์</strong></p>
+            <p class="mb-3"><a href="tel:+66812345678" class="text-decoration-none">08x-xxx-xxxx</a></p>
+            <p class="mb-2"><i class="bi bi-line text-success me-2"></i><strong>LINE</strong></p>
+            <p class="mb-0">@krittincafe</p>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <div class="map-container rounded-4 overflow-hidden shadow">
+            <!-- Google Maps Embed - เปลี่ยนพิกัดตามที่ตั้งจริง -->
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3875.548!2d100.5615!3d13.7308!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDQzJzUwLjkiTiAxMDDCsDMzJzQxLjQiRQ!5e0!3m2!1sth!2sth!4v1700000000000!5m2!1sth!2sth" 
+              width="100%" 
+              height="400" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              title="แผนที่ Krittin Cafe">
+            </iframe>
+          </div>
+          <p class="text-muted small mt-2 text-center">
+            <i class="bi bi-info-circle me-1"></i>
+            หมายเหตุ: แผนที่นี้เป็นตัวอย่าง กรุณาแก้ไขพิกัดในไฟล์ index.html ตามที่ตั้งจริงของร้าน
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section id="contact" class="py-5 bg-dark text-white">
+    <div class="container text-center">
+      <h2 class="mb-3">พร้อมสัมผัสความหอมของกาแฟแล้วหรือยัง?</h2>
+      <p class="mb-4 opacity-75">มาเยี่ยมชมร้านหรือติดต่อเราได้เลย</p>
+      <a href="tel:+66812345678" class="btn btn-primary btn-lg px-4 me-2 mb-2">
+        <i class="bi bi-telephone-fill me-2"></i>โทรหาเรา
+      </a>
+      <a href="#location" class="btn btn-outline-light btn-lg px-4 mb-2">
+        <i class="bi bi-map me-2"></i>ดูแผนที่
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4 bg-black text-white-50 text-center">
+    <div class="container">
+      <p class="mb-1">&copy; 2024–2026 Krittin Cafe. All rights reserved.</p>
+      <p class="small mb-0">Made with <i class="bi bi-heart-fill text-danger"></i> for coffee lovers</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>

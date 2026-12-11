@@ -1,0 +1,246 @@
+/* ========================================
+   Krittin Cafe - Custom Styles
+   Bootstrap 5 based, mobile-first
+   ======================================== */
+
+:root {
+  --primary: #6F4E37;       /* Coffee brown */
+  --primary-dark: #4A3222;
+  --primary-light: #A67B5B;
+  --accent: #D4A574;        /* Creamy caramel */
+  --bg-light: #F8F5F2;
+  --text-dark: #2C2C2C;
+  --navbar-height: 70px;
+}
+
+/* Base */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Prompt', sans-serif;
+  color: var(--text-dark);
+  padding-top: var(--navbar-height);
+  background-color: #fff;
+}
+
+h1, h2, h3, .hero-title {
+  font-family: 'Playfair Display', 'Prompt', serif;
+}
+
+/* Navbar */
+.navbar {
+  background-color: rgba(74, 50, 34, 0.95) !important;
+  backdrop-filter: blur(8px);
+  height: var(--navbar-height);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.navbar.scrolled {
+  background-color: rgba(74, 50, 34, 0.98) !important;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+}
+
+.navbar-brand {
+  font-size: 1.35rem;
+  letter-spacing: 0.5px;
+}
+
+.navbar-nav .nav-link {
+  font-weight: 500;
+  padding: 0.5rem 1rem !important;
+  transition: color 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: var(--accent) !important;
+}
+
+/* Hero */
+.hero-section {
+  min-height: calc(100vh - var(--navbar-height));
+  background: url('https://images.unsplash.com/photo-1442512595331-e89e7384260c?w=1600&q=80') center/cover no-repeat;
+  position: relative;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(74, 50, 34, 0.75) 0%, rgba(111, 78, 55, 0.65) 100%);
+}
+
+.hero-title {
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+  letter-spacing: 1px;
+}
+
+.hero-subtitle {
+  font-weight: 300;
+  opacity: 0.95;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  font-weight: 500;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+.btn-outline-light:hover {
+  color: var(--primary-dark);
+}
+
+/* Sections */
+.section-title {
+  font-weight: 700;
+  position: relative;
+  display: inline-block;
+  margin-bottom: 0.5rem;
+}
+
+.section-title::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: var(--primary);
+  margin-top: 8px;
+  border-radius: 2px;
+}
+
+#about .section-title::after,
+#menu .section-title::after,
+#location .section-title::after {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* About */
+.about-image img {
+  object-fit: cover;
+  height: 360px;
+  transition: transform 0.4s ease;
+}
+
+.about-image:hover img {
+  transform: scale(1.03);
+}
+
+.feature-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--bg-light);
+  padding: 0.5rem 1rem;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Menu */
+#menu {
+  background-color: var(--bg-light) !important;
+}
+
+.nav-pills .nav-link {
+  color: var(--primary-dark);
+  font-weight: 500;
+  border-radius: 50px;
+  padding: 0.5rem 1.25rem;
+  margin: 0.25rem;
+}
+
+.nav-pills .nav-link.active {
+  background-color: var(--primary);
+  color: #fff;
+}
+
+.menu-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  border-radius: 12px !important;
+}
+
+.menu-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(111, 78, 55, 0.15) !important;
+}
+
+.menu-card .card-title {
+  font-weight: 600;
+  color: var(--primary-dark);
+}
+
+.price {
+  font-weight: 700;
+  color: var(--primary);
+  font-size: 1.1rem;
+  white-space: nowrap;
+}
+
+/* Location */
+.location-info {
+  background: var(--bg-light);
+  border: 1px solid rgba(111, 78, 55, 0.1);
+}
+
+.map-container {
+  min-height: 400px;
+  background: #e9ecef;
+}
+
+.map-container iframe {
+  display: block;
+}
+
+/* Contact CTA */
+#contact {
+  background: linear-gradient(135deg, #4A3222 0%, #6F4E37 100%) !important;
+}
+
+/* Footer */
+footer {
+  font-size: 0.9rem;
+}
+
+/* Responsive tweaks */
+@media (max-width: 767.98px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .about-image img {
+    height: 260px;
+  }
+
+  .map-container iframe {
+    height: 300px;
+  }
+
+  .navbar-brand {
+    font-size: 1.15rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .hero-section {
+    min-height: 70vh;
+  }
+
+  .btn-lg {
+    padding: 0.6rem 1.25rem;
+    font-size: 1rem;
+  }
+}
+
+/* Utility */
+.text-primary {
+  color: var(--primary) !important;
+}
