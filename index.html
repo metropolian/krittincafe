@@ -88,240 +88,340 @@
     </div>
   </section>
 
-  <!-- Menu Section -->
-  <section id="menu" class="py-5 bg-light">
+  <!-- Menu Intro -->
+  <section id="menu" class="py-5 menu-intro">
+    <div class="container text-center">
+      <h2 class="section-title text-white">เมนูของเรา</h2>
+      <p class="text-white-50 mb-0">เลือกเครื่องดื่มและขนมโปรดของคุณ · มีทั้งร้อนและเย็น</p>
+    </div>
+  </section>
+
+  <!-- Coffee Section -->
+  <section id="menu-coffee" class="py-5 menu-section menu-coffee">
     <div class="container">
       <div class="text-center mb-5">
-        <h2 class="section-title">เมนูของเรา</h2>
-        <p class="text-muted">เลือกเครื่องดื่มและขนมโปรดของคุณ</p>
+        <h3 class="section-title">กาแฟ</h3>
+        <p class="text-muted">กาแฟคั่วสด ชงด้วยใจ · เลือกได้ทั้งร้อนและเย็น</p>
       </div>
-
-      <!-- Menu Tabs -->
-      <ul class="nav nav-pills justify-content-center mb-4 flex-wrap" id="menuTabs" role="tablist">
-        <li class="nav-item" role="presentation">
-          <button class="nav-link active" id="coffee-tab" data-bs-toggle="pill" data-bs-target="#coffee" type="button" role="tab">กาแฟ</button>
-        </li>
-        <li class="nav-item" role="presentation">
-          <button class="nav-link" id="noncoffee-tab" data-bs-toggle="pill" data-bs-target="#noncoffee" type="button" role="tab">เครื่องดื่มอื่นๆ</button>
-        </li>
-        <li class="nav-item" role="presentation">
-          <button class="nav-link" id="bakery-tab" data-bs-toggle="pill" data-bs-target="#bakery" type="button" role="tab">ขนมและของหวาน</button>
-        </li>
-      </ul>
-
-      <div class="tab-content" id="menuTabContent">
-        <!-- Coffee -->
-        <div class="tab-pane fade show active" id="coffee" role="tabpanel">
-          <div class="row g-4">
-            <div class="col-md-6 col-lg-4">
-              <div class="menu-card card h-100 border-0 shadow-sm">
-                <div class="card-body">
-                  <div class="d-flex justify-content-between align-items-start mb-2">
-                    <h5 class="card-title mb-0">Espresso</h5>
-                    <span class="price">45฿</span>
-                  </div>
-                  <p class="card-text text-muted small">กาแฟเข้มข้นสกัดสดใหม่</p>
-                </div>
-              </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="menu-card card h-100 border-0 shadow-sm overflow-hidden">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1510590337019-5ef8d3d32116?w=600&q=80" class="card-img-top" alt="Espresso">
             </div>
-            <div class="col-md-6 col-lg-4">
-              <div class="menu-card card h-100 border-0 shadow-sm">
-                <div class="card-body">
-                  <div class="d-flex justify-content-between align-items-start mb-2">
-                    <h5 class="card-title mb-0">Americano</h5>
-                    <span class="price">55฿</span>
-                  </div>
-                  <p class="card-text text-muted small">เอสเปรสโซ่ผสมน้ำร้อน</p>
-                </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="card-title mb-0">Espresso</h5>
+                <span class="price">45฿</span>
               </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-              <div class="menu-card card h-100 border-0 shadow-sm">
-                <div class="card-body">
-                  <div class="d-flex justify-content-between align-items-start mb-2">
-                    <h5 class="card-title mb-0">Latte</h5>
-                    <span class="price">65฿</span>
-                  </div>
-                  <p class="card-text text-muted small">กาแฟนมหอมนุ่ม</p>
-                </div>
-              </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-              <div class="menu-card card h-100 border-0 shadow-sm">
-                <div class="card-body">
-                  <div class="d-flex justify-content-between align-items-start mb-2">
-                    <h5 class="card-title mb-0">Cappuccino</h5>
-                    <span class="price">65฿</span>
-                  </div>
-                  <p class="card-text text-muted small">กาแฟนมฟองนุ่ม รสกลมกล่อม</p>
-                </div>
-              </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-              <div class="menu-card card h-100 border-0 shadow-sm">
-                <div class="card-body">
-                  <div class="d-flex justify-content-between align-items-start mb-2">
-                    <h5 class="card-title mb-0">Mocha</h5>
-                    <span class="price">75฿</span>
-                  </div>
-                  <p class="card-text text-muted small">กาแฟช็อกโกแลตนุ่มละมุน</p>
-                </div>
-              </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-              <div class="menu-card card h-100 border-0 shadow-sm">
-                <div class="card-body">
-                  <div class="d-flex justify-content-between align-items-start mb-2">
-                    <h5 class="card-title mb-0">Cold Brew</h5>
-                    <span class="price">70฿</span>
-                  </div>
-                  <p class="card-text text-muted small">กาแฟสกัดเย็น รสชาติสะอาด</p>
-                </div>
+              <p class="card-text text-muted small mb-3">กาแฟเข้มข้นสกัดสดใหม่</p>
+              <div class="temp-options">
+                <span class="badge badge-hot"><i class="bi bi-thermometer-high"></i> ร้อน</span>
+                <span class="badge badge-cold"><i class="bi bi-snow"></i> เย็น</span>
               </div>
             </div>
           </div>
         </div>
-
-        <!-- Non-Coffee -->
-        <div class="tab-pane fade" id="noncoffee" role="tabpanel">
-          <div class="row g-4">
-            <div class="col-md-6 col-lg-4">
-              <div class="menu-card card h-100 border-0 shadow-sm">
-                <div class="card-body">
-                  <div class="d-flex justify-content-between align-items-start mb-2">
-                    <h5 class="card-title mb-0">Matcha Latte</h5>
-                    <span class="price">75฿</span>
-                  </div>
-                  <p class="card-text text-muted small">มัทฉะพรีเมียมผสมนม</p>
-                </div>
-              </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="menu-card card h-100 border-0 shadow-sm overflow-hidden">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&q=80" class="card-img-top" alt="Americano">
             </div>
-            <div class="col-md-6 col-lg-4">
-              <div class="menu-card card h-100 border-0 shadow-sm">
-                <div class="card-body">
-                  <div class="d-flex justify-content-between align-items-start mb-2">
-                    <h5 class="card-title mb-0">Chocolate</h5>
-                    <span class="price">65฿</span>
-                  </div>
-                  <p class="card-text text-muted small">ช็อกโกแลตร้อน/เย็น</p>
-                </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="card-title mb-0">Americano</h5>
+                <span class="price">55฿</span>
               </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-              <div class="menu-card card h-100 border-0 shadow-sm">
-                <div class="card-body">
-                  <div class="d-flex justify-content-between align-items-start mb-2">
-                    <h5 class="card-title mb-0">Thai Tea</h5>
-                    <span class="price">55฿</span>
-                  </div>
-                  <p class="card-text text-muted small">ชาไทยสูตรพิเศษ</p>
-                </div>
-              </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-              <div class="menu-card card h-100 border-0 shadow-sm">
-                <div class="card-body">
-                  <div class="d-flex justify-content-between align-items-start mb-2">
-                    <h5 class="card-title mb-0">Fresh Lemonade</h5>
-                    <span class="price">50฿</span>
-                  </div>
-                  <p class="card-text text-muted small">น้ำมะนาวสดชื่น</p>
-                </div>
-              </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-              <div class="menu-card card h-100 border-0 shadow-sm">
-                <div class="card-body">
-                  <div class="d-flex justify-content-between align-items-start mb-2">
-                    <h5 class="card-title mb-0">Smoothie</h5>
-                    <span class="price">80฿</span>
-                  </div>
-                  <p class="card-text text-muted small">สมูทตี้ผลไม้ตามฤดูกาล</p>
-                </div>
-              </div>
-            </div>
-            <div class="col-md-6 col-lg-4">
-              <div class="menu-card card h-100 border-0 shadow-sm">
-                <div class="card-body">
-                  <div class="d-flex justify-content-between align-items-start mb-2">
-                    <h5 class="card-title mb-0">Iced Cocoa</h5>
-                    <span class="price">60฿</span>
-                  </div>
-                  <p class="card-text text-muted small">โกโก้เย็นเข้มข้น</p>
-                </div>
+              <p class="card-text text-muted small mb-3">เอสเปรสโซ่ผสมน้ำร้อน</p>
+              <div class="temp-options">
+                <span class="badge badge-hot"><i class="bi bi-thermometer-high"></i> ร้อน</span>
+                <span class="badge badge-cold"><i class="bi bi-snow"></i> เย็น</span>
               </div>
             </div>
           </div>
         </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="menu-card card h-100 border-0 shadow-sm overflow-hidden">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1561882468-9110e03e0f78?w=600&q=80" class="card-img-top" alt="Latte">
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="card-title mb-0">Latte</h5>
+                <span class="price">65฿</span>
+              </div>
+              <p class="card-text text-muted small mb-3">กาแฟนมหอมนุ่ม</p>
+              <div class="temp-options">
+                <span class="badge badge-hot"><i class="bi bi-thermometer-high"></i> ร้อน</span>
+                <span class="badge badge-cold"><i class="bi bi-snow"></i> เย็น</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="menu-card card h-100 border-0 shadow-sm overflow-hidden">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=600&q=80" class="card-img-top" alt="Cappuccino">
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="card-title mb-0">Cappuccino</h5>
+                <span class="price">65฿</span>
+              </div>
+              <p class="card-text text-muted small mb-3">กาแฟนมฟองนุ่ม รสกลมกล่อม</p>
+              <div class="temp-options">
+                <span class="badge badge-hot"><i class="bi bi-thermometer-high"></i> ร้อน</span>
+                <span class="badge badge-cold"><i class="bi bi-snow"></i> เย็น</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="menu-card card h-100 border-0 shadow-sm overflow-hidden">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=600&q=80" class="card-img-top" alt="Mocha">
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="card-title mb-0">Mocha</h5>
+                <span class="price">75฿</span>
+              </div>
+              <p class="card-text text-muted small mb-3">กาแฟช็อกโกแลตนุ่มละมุน</p>
+              <div class="temp-options">
+                <span class="badge badge-hot"><i class="bi bi-thermometer-high"></i> ร้อน</span>
+                <span class="badge badge-cold"><i class="bi bi-snow"></i> เย็น</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="menu-card card h-100 border-0 shadow-sm overflow-hidden">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&q=80" class="card-img-top" alt="Cold Brew">
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="card-title mb-0">Cold Brew</h5>
+                <span class="price">70฿</span>
+              </div>
+              <p class="card-text text-muted small mb-3">กาแฟสกัดเย็น รสชาติสะอาด</p>
+              <div class="temp-options">
+                <span class="badge badge-cold"><i class="bi bi-snow"></i> เย็นเท่านั้น</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-        <!-- Bakery -->
-        <div class="tab-pane fade" id="bakery" role="tabpanel">
-          <div class="row g-4">
-            <div class="col-md-6 col-lg-4">
-              <div class="menu-card card h-100 border-0 shadow-sm">
-                <div class="card-body">
-                  <div class="d-flex justify-content-between align-items-start mb-2">
-                    <h5 class="card-title mb-0">Croissant</h5>
-                    <span class="price">55฿</span>
-                  </div>
-                  <p class="card-text text-muted small">ครัวซองต์เนยสดกรอบนอกนุ่มใน</p>
-                </div>
+  <!-- Non-Coffee Drinks Section -->
+  <section id="menu-drinks" class="py-5 menu-section menu-drinks">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h3 class="section-title">เครื่องดื่มอื่นๆ</h3>
+        <p class="text-muted">มัทฉะ ช็อกโกแลต ชาไทย และอื่นๆ · มีทั้งร้อนและเย็น</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="menu-card card h-100 border-0 shadow-sm overflow-hidden">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1536256263959-270a7c8d3d45?w=600&q=80" class="card-img-top" alt="Matcha Latte">
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="card-title mb-0">Matcha Latte</h5>
+                <span class="price">75฿</span>
+              </div>
+              <p class="card-text text-muted small mb-3">มัทฉะพรีเมียมผสมนม</p>
+              <div class="temp-options">
+                <span class="badge badge-hot"><i class="bi bi-thermometer-high"></i> ร้อน</span>
+                <span class="badge badge-cold"><i class="bi bi-snow"></i> เย็น</span>
               </div>
             </div>
-            <div class="col-md-6 col-lg-4">
-              <div class="menu-card card h-100 border-0 shadow-sm">
-                <div class="card-body">
-                  <div class="d-flex justify-content-between align-items-start mb-2">
-                    <h5 class="card-title mb-0">Chocolate Brownie</h5>
-                    <span class="price">65฿</span>
-                  </div>
-                  <p class="card-text text-muted small">บราวนี่ช็อกโกแลตนุ่มฉ่ำ</p>
-                </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="menu-card card h-100 border-0 shadow-sm overflow-hidden">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?w=600&q=80" class="card-img-top" alt="Chocolate">
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="card-title mb-0">Chocolate</h5>
+                <span class="price">65฿</span>
+              </div>
+              <p class="card-text text-muted small mb-3">ช็อกโกแลตร้อน / เย็น</p>
+              <div class="temp-options">
+                <span class="badge badge-hot"><i class="bi bi-thermometer-high"></i> ร้อน</span>
+                <span class="badge badge-cold"><i class="bi bi-snow"></i> เย็น</span>
               </div>
             </div>
-            <div class="col-md-6 col-lg-4">
-              <div class="menu-card card h-100 border-0 shadow-sm">
-                <div class="card-body">
-                  <div class="d-flex justify-content-between align-items-start mb-2">
-                    <h5 class="card-title mb-0">Cheesecake</h5>
-                    <span class="price">85฿</span>
-                  </div>
-                  <p class="card-text text-muted small">ชีสเค้กครีมชีสนุ่มละมุน</p>
-                </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="menu-card card h-100 border-0 shadow-sm overflow-hidden">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=600&q=80" class="card-img-top" alt="Thai Tea">
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="card-title mb-0">Thai Tea</h5>
+                <span class="price">55฿</span>
+              </div>
+              <p class="card-text text-muted small mb-3">ชาไทยสูตรพิเศษ</p>
+              <div class="temp-options">
+                <span class="badge badge-hot"><i class="bi bi-thermometer-high"></i> ร้อน</span>
+                <span class="badge badge-cold"><i class="bi bi-snow"></i> เย็น</span>
               </div>
             </div>
-            <div class="col-md-6 col-lg-4">
-              <div class="menu-card card h-100 border-0 shadow-sm">
-                <div class="card-body">
-                  <div class="d-flex justify-content-between align-items-start mb-2">
-                    <h5 class="card-title mb-0">Banana Bread</h5>
-                    <span class="price">50฿</span>
-                  </div>
-                  <p class="card-text text-muted small">ขนมปังกล้วยหอมโฮมเมด</p>
-                </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="menu-card card h-100 border-0 shadow-sm overflow-hidden">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1523677011780-c8ee304c8d9c?w=600&q=80" class="card-img-top" alt="Fresh Lemonade">
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="card-title mb-0">Fresh Lemonade</h5>
+                <span class="price">50฿</span>
+              </div>
+              <p class="card-text text-muted small mb-3">น้ำมะนาวสดชื่น</p>
+              <div class="temp-options">
+                <span class="badge badge-cold"><i class="bi bi-snow"></i> เย็นเท่านั้น</span>
               </div>
             </div>
-            <div class="col-md-6 col-lg-4">
-              <div class="menu-card card h-100 border-0 shadow-sm">
-                <div class="card-body">
-                  <div class="d-flex justify-content-between align-items-start mb-2">
-                    <h5 class="card-title mb-0">Cookie</h5>
-                    <span class="price">35฿</span>
-                  </div>
-                  <p class="card-text text-muted small">คุกกี้เนยสดอบใหม่</p>
-                </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="menu-card card h-100 border-0 shadow-sm overflow-hidden">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1505252585461-04db1eb44624?w=600&q=80" class="card-img-top" alt="Smoothie">
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="card-title mb-0">Smoothie</h5>
+                <span class="price">80฿</span>
+              </div>
+              <p class="card-text text-muted small mb-3">สมูทตี้ผลไม้ตามฤดูกาล</p>
+              <div class="temp-options">
+                <span class="badge badge-cold"><i class="bi bi-snow"></i> เย็นเท่านั้น</span>
               </div>
             </div>
-            <div class="col-md-6 col-lg-4">
-              <div class="menu-card card h-100 border-0 shadow-sm">
-                <div class="card-body">
-                  <div class="d-flex justify-content-between align-items-start mb-2">
-                    <h5 class="card-title mb-0">Tiramisu</h5>
-                    <span class="price">95฿</span>
-                  </div>
-                  <p class="card-text text-muted small">ทีรามิสุสูตรอิตาเลียน</p>
-                </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="menu-card card h-100 border-0 shadow-sm overflow-hidden">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=600&q=80" class="card-img-top" alt="Iced Cocoa">
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="card-title mb-0">Iced Cocoa</h5>
+                <span class="price">60฿</span>
               </div>
+              <p class="card-text text-muted small mb-3">โกโก้เย็นเข้มข้น</p>
+              <div class="temp-options">
+                <span class="badge badge-hot"><i class="bi bi-thermometer-high"></i> ร้อน</span>
+                <span class="badge badge-cold"><i class="bi bi-snow"></i> เย็น</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bakery Section -->
+  <section id="menu-bakery" class="py-5 menu-section menu-bakery">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h3 class="section-title">ขนมและของหวาน</h3>
+        <p class="text-muted">อบสดใหม่ทุกวัน คู่กับกาแฟได้อย่างลงตัว</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="menu-card card h-100 border-0 shadow-sm overflow-hidden">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&q=80" class="card-img-top" alt="Croissant">
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="card-title mb-0">Croissant</h5>
+                <span class="price">55฿</span>
+              </div>
+              <p class="card-text text-muted small mb-0">ครัวซองต์เนยสดกรอบนอกนุ่มใน</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="menu-card card h-100 border-0 shadow-sm overflow-hidden">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600&q=80" class="card-img-top" alt="Chocolate Brownie">
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="card-title mb-0">Chocolate Brownie</h5>
+                <span class="price">65฿</span>
+              </div>
+              <p class="card-text text-muted small mb-0">บราวนี่ช็อกโกแลตนุ่มฉ่ำ</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="menu-card card h-100 border-0 shadow-sm overflow-hidden">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=600&q=80" class="card-img-top" alt="Cheesecake">
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="card-title mb-0">Cheesecake</h5>
+                <span class="price">85฿</span>
+              </div>
+              <p class="card-text text-muted small mb-0">ชีสเค้กครีมชีสนุ่มละมุน</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="menu-card card h-100 border-0 shadow-sm overflow-hidden">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1586985289906-406988974504?w=600&q=80" class="card-img-top" alt="Banana Bread">
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="card-title mb-0">Banana Bread</h5>
+                <span class="price">50฿</span>
+              </div>
+              <p class="card-text text-muted small mb-0">ขนมปังกล้วยหอมโฮมเมด</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="menu-card card h-100 border-0 shadow-sm overflow-hidden">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600&q=80" class="card-img-top" alt="Cookie">
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="card-title mb-0">Cookie</h5>
+                <span class="price">35฿</span>
+              </div>
+              <p class="card-text text-muted small mb-0">คุกกี้เนยสดอบใหม่</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="menu-card card h-100 border-0 shadow-sm overflow-hidden">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600&q=80" class="card-img-top" alt="Tiramisu">
+            </div>
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="card-title mb-0">Tiramisu</h5>
+                <span class="price">95฿</span>
+              </div>
+              <p class="card-text text-muted small mb-0">ทีรามิสุสูตรอิตาเลียน</p>
             </div>
           </div>
         </div>

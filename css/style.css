@@ -118,6 +118,9 @@ h1, h2, h3, .hero-title {
 
 #about .section-title::after,
 #menu .section-title::after,
+#menu-coffee .section-title::after,
+#menu-drinks .section-title::after,
+#menu-bakery .section-title::after,
 #location .section-title::after {
   margin-left: auto;
   margin-right: auto;
@@ -145,44 +148,97 @@ h1, h2, h3, .hero-title {
   font-weight: 500;
 }
 
-/* Menu */
-#menu {
-  background-color: var(--bg-light) !important;
+/* ========== Menu Sections ========== */
+.menu-intro {
+  background: linear-gradient(135deg, #4A3222 0%, #6F4E37 100%);
+  padding-top: 3rem !important;
+  padding-bottom: 3rem !important;
 }
 
-.nav-pills .nav-link {
-  color: var(--primary-dark);
-  font-weight: 500;
-  border-radius: 50px;
-  padding: 0.5rem 1.25rem;
-  margin: 0.25rem;
+.menu-intro .section-title::after {
+  background: var(--accent);
 }
 
-.nav-pills .nav-link.active {
-  background-color: var(--primary);
-  color: #fff;
+/* Distinct backgrounds per category */
+.menu-coffee {
+  background-color: #F8F5F2;
 }
 
+.menu-drinks {
+  background-color: #EDE6DF;
+}
+
+.menu-bakery {
+  background-color: #F5EFE6;
+}
+
+/* Menu Card with image */
 .menu-card {
   transition: transform 0.25s ease, box-shadow 0.25s ease;
-  border-radius: 12px !important;
+  border-radius: 14px !important;
+  background: #fff;
 }
 
 .menu-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 24px rgba(111, 78, 55, 0.15) !important;
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(111, 78, 55, 0.18) !important;
+}
+
+.menu-img-wrap {
+  height: 200px;
+  overflow: hidden;
+  background: #e9ecef;
+}
+
+.menu-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.menu-card:hover .menu-img-wrap img {
+  transform: scale(1.06);
 }
 
 .menu-card .card-title {
   font-weight: 600;
   color: var(--primary-dark);
+  font-size: 1.15rem;
 }
 
 .price {
   font-weight: 700;
   color: var(--primary);
-  font-size: 1.1rem;
+  font-size: 1.15rem;
   white-space: nowrap;
+}
+
+/* Hot / Cold badges */
+.temp-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.badge-hot,
+.badge-cold {
+  font-weight: 500;
+  font-size: 0.75rem;
+  padding: 0.35em 0.7em;
+  border-radius: 50px;
+}
+
+.badge-hot {
+  background-color: #fff0e6;
+  color: #c45c26;
+  border: 1px solid #f0c9a8;
+}
+
+.badge-cold {
+  background-color: #e8f4fc;
+  color: #1a7aad;
+  border: 1px solid #b3d9f0;
 }
 
 /* Location */
@@ -227,6 +283,10 @@ footer {
   .navbar-brand {
     font-size: 1.15rem;
   }
+
+  .menu-img-wrap {
+    height: 180px;
+  }
 }
 
 @media (max-width: 575.98px) {
@@ -237,6 +297,10 @@ footer {
   .btn-lg {
     padding: 0.6rem 1.25rem;
     font-size: 1rem;
+  }
+
+  .menu-img-wrap {
+    height: 160px;
   }
 }
 
